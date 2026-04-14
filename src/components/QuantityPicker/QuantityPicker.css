@@ -1,0 +1,8 @@
+.qty-picker-container { margin-bottom: 25px; }
+.qty-label { display: block; font-weight: 600; margin-bottom: 12px; font-size: 15px; }
+.qty-controls-wrapper { display: flex; align-items: center; gap: 15px; }
+.qty-controls { border: 1px solid #e0e0e0; display: flex; border-radius: 4px; height: 36px; }
+.qty-controls button { width: 36px; border: none; background: #fff; cursor: pointer; font-size: 18px; transition: 0.2s; }
+.qty-controls button:hover { background: #f5f5f5; }
+.qty-controls input { width: 45px; text-align: center; border-left: 1px solid #e0e0e0; border-right: 1px solid #e0e0e0; border-top: none; border-bottom: none; outline: none; }
+.qty-stock-text { color: #757575; font-size: 14px; }

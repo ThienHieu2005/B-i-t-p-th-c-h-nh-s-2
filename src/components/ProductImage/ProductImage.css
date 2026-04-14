@@ -1,0 +1,11 @@
+.image-viewer-box {
+    flex: 1.2;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    min-height: 400px;
+    overflow: hidden;
+  }
+  .image-main { width: 100%; height: auto; object-fit: contain; }

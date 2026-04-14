@@ -1,0 +1,14 @@
+.details-container { flex: 1; display: flex; flex-direction: column; }
+.details-title { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.details-meta { color: #666; font-size: 14px; margin-bottom: 20px; }
+.highlight-blue { color: #0066ff; font-weight: 500; }
+
+.details-price-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 15px; }
+.price-now { color: #0066ff; font-size: 32px; font-weight: bold; text-decoration: underline; }
+.price-old { color: #999; text-decoration: line-through; font-size: 18px; }
+
+.details-desc { color: #444; font-size: 15px; line-height: 1.6; margin-bottom: 25px; }
+
+.details-actions { display: flex; gap: 12px; }
+.btn-cart { flex: 1.2; background: #0066ff; color: #fff; border: none; height: 48px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+.btn-buy { flex: 1; background: #f2f2f2; color: #333; border: none; height: 48px; border-radius: 6px; font-weight: bold; cursor: pointer; }

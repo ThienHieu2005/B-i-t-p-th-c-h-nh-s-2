@@ -1,0 +1,27 @@
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #f8f9fa; /* Màu nền nhẹ cho sang */
+}
+
+.product-layout-card {
+  display: flex;
+  background-color: #fff;
+  width: 100%;
+  max-width: 1100px;
+  gap: 40px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Hiệu ứng đổ bóng nhẹ */
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .product-layout-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
